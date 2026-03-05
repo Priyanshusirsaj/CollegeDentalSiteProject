@@ -1,0 +1,370 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'RoboticCyborg', sans-serif;
+}
+
+body {
+    background-color: #E3E0DB;
+
+}
+
+
+#main {
+    padding: 30px;
+}
+
+
+button:hover{
+    transform: scale(1.05);
+    transition: 0.8s;
+}
+/* // nav section styling start here */
+
+#nav_s {
+    height: 80px;
+    background-color: #4169E1;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+ 
+
+.nav_item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.nav_logo {
+    height: 20px;
+    width: 20px;
+    background-size: cover;
+
+}
+
+.nav_input {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    margin-right: 2px;
+    background-color: #E5E5E0;
+}
+
+input:focus {
+    outline: none;
+}
+
+
+.input_button {
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+}
+
+.nav_but {
+    width: 83px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.menu_icon{
+    position: relative;
+}
+.menu{
+    height: 500px;
+    width: 180px;
+    background-color: #4169E1;
+    opacity: 0.7;
+    position: absolute;
+    z-index: 2;
+    top: 85px;
+    right: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.30);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    display: none;
+    transition: 1s;
+    padding: 8px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+.appoint{
+    background-color: white;
+    padding: 8px;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.logout{
+    background-color: rgb(206, 15, 15);
+    border-radius: 4px;
+    padding: 10px;
+    width: 100%;
+}
+
+
+.night_mode{
+    border: none;
+    border-radius: 100%;
+    padding: 5px;
+    margin-left: 8px;
+    position: absolute;
+    background-color: white;
+    top: 88px;
+    right: 20px;
+}
+/* // hero section styling start here */
+
+.hero {
+    height: 500px;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.swiper-wrapper {
+    height: 100%;
+
+}
+
+.swiper-slide {
+    height: 100%;
+}
+
+.hero {
+    width: 100%;
+
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.swiper-wrapper {
+    height: 100%;
+}
+
+.swiper-slide {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Background Images */
+.slide1 {
+    background-image: url("/assets/hero9.jpg");
+    background-size: cover;
+    height: 100%;
+}
+
+.slide2 {
+    background-image: url("/assets/hero8.jpg");
+    background-size: cover;
+}
+
+.slide3 {
+    background-image: url("/assets/hero4.jpg");
+    background-size: cover;
+}
+
+.hero-content {
+    max-width: 600px;
+    margin-top: 50px;
+    color: black;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    border: none;
+    background-color: #4169E1;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+.hero-btn:hover {
+    background: #084298;
+    transition: 2s;
+}
+
+/* Pagination Style */
+.swiper-pagination-bullet {
+    background: white;
+}
+
+
+
+/* // doctor qualificatio styling start here */
+#doc {
+    height: 330px;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 5px;
+}
+
+.doc_detail {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.doc_text {
+    height: 100%;
+    width: 100%;
+    background-color: #EDEAE5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px;
+
+}
+
+.doc_text,
+p {
+    margin-top: 6px;
+}
+
+.doc_img {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EDEAE5;
+}
+
+.doc_Wrapper1 {
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+    background-color: yellow;
+    background-image: url("/assets/doctor1.jpeg");
+    background-size: cover;
+}
+
+
+.doctor2 {
+    background-image: url("/assets/doctor2.png");
+    background-size: cover;
+}
+
+.doctor3 {
+    background-image: url("/assets/doctor3.jpeg");
+    background-size: cover;
+}
+
+
+/* question and answer section */
+
+#qs_section {
+    background-color: white;
+    height: 600px;
+    /* display: flex; */
+    justify-content: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.qs_img {
+    margin-top: 5px;
+    background-image: url("/assets/qs.png");
+    height: 80%;
+    width: 100%;
+    background-color: red;
+    background-size: cover;
+}
+
+
+
+
+/* // footer section start here */
+footer {
+    background-color: #3C3C3C;
+    height: 400px;
+    width: 100%;
+    padding: 20px;
+}
+
+.foot_heading {
+    display: flex;
+    align-items: center;
+}
+
+.foot_details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+.foot_details,p{
+    color: rgb(186, 174, 174);
+}
+
+
+.foot_end1{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+.foot_ends{
+    display: flex;
+   
+}
+
+
+
+/* // google map section */
+
+iframe{
+    height: 500px;
+    width: 100%;
+}
+
+hr {
+    margin-top: 9px;
+    border: none;
+    height: 3px;
+    background: linear-gradient(to right, red, orange, yellow, blue, green);
+    opacity: 0.4;
+    transition: 0.3s;
+  }
+  

@@ -1,0 +1,45 @@
+.status_wrapper{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg,#9a9ee9,#f4f4f4);
+}
+
+.status_card{
+    background: white;
+    padding: 40px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+.icon{
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.success{ color: green; }
+.reject{ color: red; }
+.process{ color: orange; }
+
+.status_btn{
+    padding: 10px 20px;
+    border: none;
+    background: #6c73ff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.status_btn:hover{
+    background: #4f55d6;
+}

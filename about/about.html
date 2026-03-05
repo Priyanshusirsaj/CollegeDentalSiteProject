@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Clinic</title>
+  <link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/about/about.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body id="body">
+  <!-- nav section start here -->
+  <nav id="nav">
+    <div id="nav_s">
+      <div class="nav_item">
+        <img src="/assets/logo tooth.png" height="48px" />
+      </div>
+
+      <div class="nav_item" style="width: 490px; height: 30px; ">
+        <input type="search" placeholder="search Here....." class="nav_input" />
+        <button class="input_button">
+          <i class="ri-search-eye-line" style="font-size: 20px;"></i>
+        </button>
+      </div>
+
+      <div class="nav_item">
+        <div class="nav_button">
+          <button class="nav_but"><a href="/login/login.html">Login</a></button>
+          <button class="nav_but" style="background-color: #E5E5E0;"><a
+              href="/register/register.html">Register</a></button>
+          <button style="padding: 5px; border: none; border-radius: 8px;  margin-left: 8px;" id="menu_icon">
+            <i class="ri-menu-3-line"></i></button>
+          <div class="menu">
+            <a href="/appointment/appoint.html" class="appoint">Appointment</a>
+            <a href="/checkStatus/status.html" class="appoint">Check Status</a>
+            <a href="about/about.html" class="logout" style="background-color: white;">About</a>
+            <a class="appoint" id="contact">Contact</a>
+            <a class="logout" id="logout" style="background-color: white; margin-top: 270px;">LogOut</a>
+          </div>
+          <button class="night_mode"><i class="ri-moon-fill"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="about">
+    <div class="about-container">
+
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09" alt="Doctor">
+      </div>
+
+      <div class="about-content">
+        <h2>Dr. Priyaanshu Sirsaaj</h2>
+        <h4>BDS, MDS (Oral & Cosmetic Dentist)</h4>
+        <p>
+          Dr. Priyaanshu is a certified dental surgeon with 8+ years of experience
+          in advanced dental procedures and painless treatments.
+        </p>
+
+        <div class="stats">
+          <div>
+            <h3>8+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div>
+            <h3>1500+</h3>
+            <p>Happy Patients</p>
+          </div>
+          <div>
+            <h3>500+</h3>
+            <p>Successful Root Canals</p>
+          </div>
+        </div>
+
+        <button onclick="toggleInfo()" class="btn">Read More</button>
+
+        <div id="moreInfo" class="more-info">
+          <h3>Qualifications</h3>
+          <ul>
+            <li>BDS – Mumbai University</li>
+            <li>MDS – Oral & Cosmetic Dentistry</li>
+            <li>Certified Invisalign Provider</li>
+            <li>Member – Indian Dental Association</li>
+          </ul>
+
+          <h3>Clinic Information</h3>
+          <p><strong>SmileCare Dental Clinic</strong></p>
+          <p>📍 Gondia Maharashtra, India</p>
+          <p>🕒 Mon–Sat: 10AM – 8PM</p>
+          <p>📞 +91 9876543210</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- // short togle details javascript code -->
+  <script>
+    function toggleInfo() {
+      const info = document.getElementById("moreInfo");
+      if (info.style.display === "block") {
+        info.style.display = "none";
+      } else {
+        info.style.display = "block";
+      }
+    }
+  </script>
+
+
+  <!-- // footer section start here -->
+  <footer>
+    <div class="footers">
+      <div class="foot_heading">
+        <img src="/assets/logo tooth.png" alt="" height="100px" width="100" />
+        <h1 style="color: #9a9ee9;"><span style="color: white; font-size: 50px;">H</span>ealthCare <span
+            style="color: white; font-size: 50px;">C</span>linic</h1>
+      </div>
+      <div class="foot_details">
+        <div>
+          <h2 style="color: white;">Clove Advantage</h2>
+          <p>Clinics Near Me</p>
+          <p>Patient Testimonials</p>
+          <p>Patient Feedback</p>
+          <p>Online Payments</p>
+          <p>Vision & Mission</p>
+          <p>News & Media</p>
+        </div>
+
+        <div>
+          <h2 style="color: white;">Quick Links</h2>
+          <p>Invisalign</p>
+          <p>Book Appointment</p>
+          <p>Blogs</p>
+          <p>Career</p>
+          <p>News & Media</p>
+          <p>Dental Education Videos</p>
+          <p>Clove’s Scientific Journal</p>
+          <p>Dental Problem & Treatments</p>
+        </div>
+
+        <div>
+          <h2 style="color: white;">Explore Clove</h2>
+          <p>Awards & Recognitions</p>
+          <p>Outreach Programs</p>
+          <p>Board of Directors</p>
+          <p>Vision & Mission</p>
+          <p>News & Media</p>
+          <p>Gallery</p>
+          <p>Clove’s Scientific Journal</p>
+          <p>Contact Us</p>
+        </div>
+
+        <div>
+          <h2 style="color: white;">Endodontist</h2>
+          <p>Pedodontist</p>
+          <p>Implantologist</p>
+          <p>Orthodontist</p>
+          <p>Periodontist</p>
+        </div>
+      </div>
+    </div>
+    <hr style="color: greenyellow;">
+    <div class="foot_end1">
+      <div class="foot_ends">
+        <p style="color:#F69249;">Privacy & Policy</p>
+        <p style="margin-left: 8px; color: #F69249;">Terms and Condition</p>
+      </div>
+    </div>
+
+
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+      effect: "fade",
+      fadeEffect: {
+        crossFade: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+
+  </script>
+
+  <script src="/index.js"></script>
+</body>
+
+</html>

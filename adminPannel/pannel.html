@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Dental Clinic</title>
+<link rel="stylesheet" href="pannel.css">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="admin_container">
+
+<header>
+<h2>🦷 Dental Clinic Admin</h2>
+
+<button id="logout">
+<i class="ri-logout-box-line"></i>
+Logout
+</button>
+
+</header>
+
+
+<section class="dashboard">
+
+<div class="card">
+<h3>Total Appointments</h3>
+<p id="total">5</p>
+</div>
+
+<div class="card">
+<h3>Pending</h3>
+<p id="pending">3</p>
+</div>
+
+<div class="card">
+<h3>Completed</h3>
+<p id="complete">2</p>
+</div>
+
+</section>
+
+
+
+<section class="table_section">
+
+<h2>Appointments</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Date</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="tableBody">
+
+<tr>
+<td>Rahul Sharma</td>
+<td>rahul@gmail.com</td>
+<td>10 June</td>
+<td class="status">Pending</td>
+
+<td>
+
+<button class="completeBtn">Complete</button>
+<button class="deleteBtn">Delete</button>
+
+</td>
+
+</tr>
+
+
+<tr>
+<td>Priya Verma</td>
+<td>priya@gmail.com</td>
+<td>11 June</td>
+<td class="status">Pending</td>
+
+<td>
+
+<button class="completeBtn">Complete</button>
+<button class="deleteBtn">Delete</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</div>
+
+<script src="pannel.js"></script>
+
+</body>
+</html>
